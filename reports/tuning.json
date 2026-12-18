@@ -1,0 +1,211 @@
+{
+  "cv": "GroupKFold(3) by prompt_id on train split",
+  "scoring": "balanced_accuracy",
+  "minutes": 12.7,
+  "best_params": {
+    "clf__C": 10.0,
+    "features__char__ngram_range": [
+      2,
+      4
+    ],
+    "features__word__ngram_range": [
+      1,
+      1
+    ]
+  },
+  "best_cv_score": 0.2866,
+  "ranking": [
+    {
+      "rank": 1,
+      "params": {
+        "clf__C": 10.0,
+        "features__char__ngram_range": [
+          2,
+          4
+        ],
+        "features__word__ngram_range": [
+          1,
+          1
+        ]
+      },
+      "cv_balanced_accuracy": 0.2866,
+      "std": 0.0076
+    },
+    {
+      "rank": 2,
+      "params": {
+        "clf__C": 30.0,
+        "features__char__ngram_range": [
+          2,
+          5
+        ],
+        "features__word__ngram_range": [
+          1,
+          2
+        ]
+      },
+      "cv_balanced_accuracy": 0.2857,
+      "std": 0.0043
+    },
+    {
+      "rank": 3,
+      "params": {
+        "clf__C": 30.0,
+        "features__char__ngram_range": [
+          2,
+          4
+        ],
+        "features__word__ngram_range": [
+          1,
+          2
+        ]
+      },
+      "cv_balanced_accuracy": 0.2857,
+      "std": 0.0064
+    },
+    {
+      "rank": 4,
+      "params": {
+        "clf__C": 1.0,
+        "features__char__ngram_range": [
+          2,
+          4
+        ],
+        "features__word__ngram_range": [
+          1,
+          2
+        ]
+      },
+      "cv_balanced_accuracy": 0.2852,
+      "std": 0.0087
+    },
+    {
+      "rank": 5,
+      "params": {
+        "clf__C": 30.0,
+        "features__char__ngram_range": [
+          2,
+          4
+        ],
+        "features__word__ngram_range": [
+          1,
+          1
+        ]
+      },
+      "cv_balanced_accuracy": 0.2843,
+      "std": 0.0044
+    },
+    {
+      "rank": 6,
+      "params": {
+        "clf__C": 10.0,
+        "features__char__ngram_range": [
+          2,
+          5
+        ],
+        "features__word__ngram_range": [
+          1,
+          2
+        ]
+      },
+      "cv_balanced_accuracy": 0.2839,
+      "std": 0.0034
+    },
+    {
+      "rank": 7,
+      "params": {
+        "clf__C": 10.0,
+        "features__char__ngram_range": [
+          2,
+          4
+        ],
+        "features__word__ngram_range": [
+          1,
+          2
+        ]
+      },
+      "cv_balanced_accuracy": 0.2829,
+      "std": 0.0087
+    },
+    {
+      "rank": 8,
+      "params": {
+        "clf__C": 10.0,
+        "features__char__ngram_range": [
+          2,
+          5
+        ],
+        "features__word__ngram_range": [
+          1,
+          1
+        ]
+      },
+      "cv_balanced_accuracy": 0.2825,
+      "std": 0.0081
+    },
+    {
+      "rank": 9,
+      "params": {
+        "clf__C": 1.0,
+        "features__char__ngram_range": [
+          2,
+          4
+        ],
+        "features__word__ngram_range": [
+          1,
+          1
+        ]
+      },
+      "cv_balanced_accuracy": 0.2806,
+      "std": 0.0019
+    },
+    {
+      "rank": 10,
+      "params": {
+        "clf__C": 30.0,
+        "features__char__ngram_range": [
+          2,
+          5
+        ],
+        "features__word__ngram_range": [
+          1,
+          1
+        ]
+      },
+      "cv_balanced_accuracy": 0.2797,
+      "std": 0.0095
+    },
+    {
+      "rank": 11,
+      "params": {
+        "clf__C": 1.0,
+        "features__char__ngram_range": [
+          2,
+          5
+        ],
+        "features__word__ngram_range": [
+          1,
+          1
+        ]
+      },
+      "cv_balanced_accuracy": 0.2797,
+      "std": 0.0039
+    },
+    {
+      "rank": 11,
+      "params": {
+        "clf__C": 1.0,
+        "features__char__ngram_range": [
+          2,
+          5
+        ],
+        "features__word__ngram_range": [
+          1,
+          2
+        ]
+      },
+      "cv_balanced_accuracy": 0.2797,
+      "std": 0.0077
+    }
+  ]
+}

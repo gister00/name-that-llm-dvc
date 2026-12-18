@@ -5,6 +5,6 @@ preprocess:
 train:
   seed: 42
   max_features: 50000   # per vectorizer
-  word_ngram_max: 2     # word 1-2 grams: vocabulary, phrasing
-  char_ngram_max: 5     # char 2-5 grams: punctuation, morphology, style
-  C: 10.0               # inverse regularisation strength
+  word_ngram_max: 1     # tuned (reports/tuning.json): word unigrams
+  char_ngram_max: 4     # tuned: char 2-4 grams
+  C: 10.0               # tuned: inverse regularisation strength
