@@ -33,7 +33,7 @@ def main():
     train = pd.read_csv(TRAIN_PATH)
 
     search = GridSearchCV(build_model(p), GRID, scoring="balanced_accuracy",
-                          cv=GroupKFold(n_splits=3), n_jobs=-1, verbose=1)
+                          cv=GroupKFold(n_splits=3), n_jobs=2, verbose=1)
     start = time.time()
     search.fit(train["text"], train["model"], groups=train["prompt_id"])
     minutes = round((time.time() - start) / 60, 1)
