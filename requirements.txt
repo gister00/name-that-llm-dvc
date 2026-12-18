@@ -1,0 +1,5 @@
+dvc[ssh]>=3.0
+pandas>=2.0
+scikit-learn>=1.3
+pyyaml>=6.0
+kaggle>=1.6

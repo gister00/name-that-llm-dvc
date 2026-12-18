@@ -1,0 +1,13 @@
+# Python / secrets
+.venv/
+__pycache__/
+*.pyc
+.env
+*.zip
+# Data: ignore contents, keep folders, DVC pointers and placeholders
+data/**
+!data/**/
+!data/**/*.dvc
+!data/**/.gitkeep
+!data/**/.gitignore
+*.cache
