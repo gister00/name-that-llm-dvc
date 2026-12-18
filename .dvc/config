@@ -1,0 +1,4 @@
+[core]
+    remote = storage
+['remote "storage"']
+    url = ssh://ssh.mini.pw.edu.pl/home/samba/baranczykm/dvc_storage/name-that-llm
