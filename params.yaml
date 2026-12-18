@@ -2,3 +2,9 @@ preprocess:
   test_size: 0.2      # share of PROMPTS held out for validation
   seed: 42
   lowercase: false    # keep case: capitalisation is part of model style
+train:
+  seed: 42
+  max_features: 50000   # per vectorizer
+  word_ngram_max: 2     # word 1-2 grams: vocabulary, phrasing
+  char_ngram_max: 5     # char 2-5 grams: punctuation, morphology, style
+  C: 10.0               # inverse regularisation strength
