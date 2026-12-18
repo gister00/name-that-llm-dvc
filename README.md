@@ -98,7 +98,8 @@ passages with typography before/after: 1530 / 0
 
 ## 3. Installation
 
-Tested on Ubuntu 20.04, Python 3.8.10, DVC 3.42.
+Tested on Ubuntu 20.04 with Python 3.8.10, DVC 3.42.0, pandas 2.0.3 and scikit-learn 1.3.2.
+Other library versions may change the metrics in the last decimal places.
 
 ```bash
 git clone git@github.com:gister00/name-that-llm-dvc.git
