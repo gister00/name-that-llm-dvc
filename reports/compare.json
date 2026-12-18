@@ -1,0 +1,38 @@
+{
+  "A logreg (current params)": {
+    "override": {},
+    "seconds": 48,
+    "cv_balanced_accuracy": 0.2866,
+    "std": 0.0076
+  },
+  "B linear SVM": {
+    "override": {
+      "classifier": "svm",
+      "C": 0.5
+    },
+    "seconds": 10,
+    "cv_balanced_accuracy": 0.2769,
+    "std": 0.0069
+  },
+  "C logreg, no cap (min_df=2)": {
+    "override": {
+      "max_features": null,
+      "min_df": 2
+    },
+    "seconds": 34,
+    "cv_balanced_accuracy": 0.2839,
+    "std": 0.0086
+  },
+  "D linear SVM, no cap, char": {
+    "override": {
+      "classifier": "svm",
+      "C": 0.5,
+      "max_features": null,
+      "min_df": 2,
+      "char_analyzer": "char"
+    },
+    "seconds": 10,
+    "cv_balanced_accuracy": 0.2769,
+    "std": 0.0102
+  }
+}
