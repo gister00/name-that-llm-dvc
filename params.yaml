@@ -1,0 +1,4 @@
+preprocess:
+  test_size: 0.2      # share of PROMPTS held out for validation
+  seed: 42
+  lowercase: false    # keep case: capitalisation is part of model style
