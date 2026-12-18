@@ -1,7 +1,7 @@
 {
   "balanced_accuracy": 0.3148,
   "accuracy": 0.3148,
-  "f1_macro": 0.312,
+  "f1_macro": 0.3103,
   "n_train": 2159,
   "n_val": 540
 }
