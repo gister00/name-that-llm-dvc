@@ -1,4 +1,4 @@
-"""Train stage: TF-IDF (word + char n-grams) + Logistic Regression.
+"""Train stage: TF-IDF (word + char n-grams) + linear classifier.
 
 Input : data/processed/train.csv, data/processed/val.csv
 Output: models/model.pkl, metrics.json
@@ -13,6 +13,7 @@ from sklearn.feature_extraction.text import TfidfVectorizer
 from sklearn.linear_model import LogisticRegression
 from sklearn.metrics import accuracy_score, balanced_accuracy_score, f1_score
 from sklearn.pipeline import FeatureUnion, Pipeline
+from sklearn.svm import LinearSVC
 
 TRAIN_PATH = "data/processed/train.csv"
 VAL_PATH = "data/processed/val.csv"
@@ -21,17 +22,20 @@ METRICS_PATH = "metrics.json"
 
 
 def build_model(p):
+    vec = dict(max_features=p.get("max_features"),   # null in YAML = no cap
+               min_df=p.get("min_df", 1),
+               sublinear_tf=True)
     features = FeatureUnion([
         ("word", TfidfVectorizer(analyzer="word",
-                                 ngram_range=(1, p["word_ngram_max"]),
-                                 max_features=p["max_features"],
-                                 sublinear_tf=True)),
-        ("char", TfidfVectorizer(analyzer="char_wb", lowercase=False,
-                                 ngram_range=(2, p["char_ngram_max"]),
-                                 max_features=p["max_features"],
-                                 sublinear_tf=True)),
+                                 ngram_range=(1, p["word_ngram_max"]), **vec)),
+        ("char", TfidfVectorizer(analyzer=p.get("char_analyzer", "char_wb"),
+                                 lowercase=False,
+                                 ngram_range=(2, p["char_ngram_max"]), **vec)),
     ])
-    clf = LogisticRegression(C=p["C"], max_iter=2000, random_state=p["seed"])
+    if p.get("classifier", "logreg") == "svm":
+        clf = LinearSVC(C=p["C"], dual=True, max_iter=5000, random_state=p["seed"])
+    else:
+        clf = LogisticRegression(C=p["C"], max_iter=2000, random_state=p["seed"])
     return Pipeline([("features", features), ("clf", clf)])
 
 
